@@ -531,6 +531,6 @@ f:RegisterAddonHook("Baganator", function()
             PrepareItemButton(frame, "CENTER", 0, 0)
             return frame
         end,
-        {default_position = "bottom_left", priority = 1}
+        {corner = "bottom_left", priority = 1}
     )
 end)
